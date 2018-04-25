@@ -4,7 +4,7 @@
 
 ## ¿Qué son? 
 
-Básicamente, una unidad de almacenamiento es un dispositivo capaz de leer y escribir información con el propósito de almacenarla permanentemente. En la actualidad contamos con muchas clases y categorías de unidades de almacenamiento, pudiendo encontrar en el mercado una amplia variedad de dispositivos internos o externos capaces de almacenar una cantidad de datos impensada en el pasado.
+Básicamente, una unidad de almacenamiento es un **dispositivo capaz de leer y escribir información con el propósito de almacenarla permanentemente.** En la actualidad contamos con muchas clases y categorías de unidades de almacenamiento, pudiendo encontrar en el mercado una amplia variedad de dispositivos internos o externos capaces de almacenar una cantidad de datos impensada en el pasado.
 
 ## ¿Cuales son?
 
@@ -12,7 +12,7 @@ Medios opcticos,medios magneticos,medios electronicos y memoria de almacenamient
 
 ## Dispositivos internos:
 
-son los encargados de asegurar la información en la CPU de nuestro computador, aunque tienen un número limitado estos dispositivos son de vital importancia para el correcto funcionamiento de nuestro equipo, los dispositivos de almacenamiento interno son:
+son los encargados de _asegurar la información en la CPU de nuestro computador,_ aunque tienen un número limitado estos dispositivos son de vital importancia para el correcto funcionamiento de nuestro equipo, los dispositivos de almacenamiento interno son:
 > Disco duro
 
 > Memoria RAM
@@ -21,7 +21,7 @@ son los encargados de asegurar la información en la CPU de nuestro computador, 
 
 ## Dispositivos externos: 
 
-estos dispositivos no son de vitalidad para el funcionamiento del computador, en cambio sirven como soporte, modos de transferencia de datos y en algunos casos como copias de seguridad para los datos de nuestro disco duro, algunos de los dispositivos de almacenamiento externo son: 
+Estos dispositivos _no son de vitalidad para el funcionamiento del computador,_ en cambio sirven como soporte, modos de transferencia de datos y en algunos casos como copias de seguridad para los datos de nuestro disco duro, algunos de los dispositivos de almacenamiento externo son: 
 > Disco duro portatil
 
 > Memoria USB
@@ -44,6 +44,13 @@ estos dispositivos no son de vitalidad para el funcionamiento del computador, en
 
 ## Dispositivos de almacenamiento temporal:
 
+> Memoria RAM
+
+> CD
+
+> CD ROM
+
+> DVD ROM 
 
 
 
