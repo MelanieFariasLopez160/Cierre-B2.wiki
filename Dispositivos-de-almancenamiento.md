@@ -53,6 +53,7 @@ Estos dispositivos _no son de vitalidad para el funcionamiento del computador,_ 
 > DVD ROM 
 
 
-
+![
+](http://tecnologia.technology/wp-content/uploads/2017/05/Dispositivos-de-almacenamiento-.jpg)
 
 
