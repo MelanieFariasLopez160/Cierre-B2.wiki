@@ -30,6 +30,10 @@ Estos dispositivos _no son de vitalidad para el funcionamiento del computador,_ 
 
 >Disco virtual
 
+![
+](http://tecnologia.technology/wp-content/uploads/2017/05/Dispositivos-de-almacenamiento-.jpg)
+
+
 ## Dispositivos de almacenamiento permanente:
 
 > Disco duro
@@ -42,6 +46,9 @@ Estos dispositivos _no son de vitalidad para el funcionamiento del computador,_ 
 
 > DVD
 
+![
+](https://image.slidesharecdn.com/laboratorio-150128000029-conversion-gate01/95/dispositivos-de-almacenamiento-interno-y-externo-6-638.jpg?cb=1422403370)
+
 ## Dispositivos de almacenamiento temporal:
 
 > Memoria RAM
@@ -53,7 +60,5 @@ Estos dispositivos _no son de vitalidad para el funcionamiento del computador,_ 
 > DVD ROM 
 
 
-![
-](http://tecnologia.technology/wp-content/uploads/2017/05/Dispositivos-de-almacenamiento-.jpg)
 
 
